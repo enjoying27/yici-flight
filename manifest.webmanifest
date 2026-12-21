@@ -1,6 +1,6 @@
 {
   "name": "懿慈航班助手",
-  "short_name": "航班助手",
+  "short_name": "懿慈航班助手",
   "description": "航班提示、天气实况、过夜推荐，一站式乘务小助手",
   "lang": "zh-CN",
   "start_url": "./",
