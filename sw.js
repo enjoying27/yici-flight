@@ -1,5 +1,5 @@
 // 离线缓存：页面骨架走网络优先，带 hash 的静态资源走缓存优先
-const CACHE = 'yici-flight-v1';
+const CACHE = 'yici-flight-v2';
 const PRECACHE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (event) => {
